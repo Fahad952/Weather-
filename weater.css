@@ -1,0 +1,12 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    width: 470px;
+    height: 650px;
+    background-image: url(01.jpg);
+    background-repeat: no-repeat;
+    margin: 20px auto auto 530px;
+    }
+
